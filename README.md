@@ -27,8 +27,8 @@ Both a full CLI/library implementation and a minimal single-screen core ship in 
 
 | Version | Module | Lines | External Dependencies | Trade-off |
 |---|---|---|---|---|
-| Readable | `datasheet_claim_guard/guard.py` | 228 | 0 (Python stdlib) | Full typing, descriptive `ClaimValidationError` diagnostics, and 4-subcommand CLI |
-| Compact | `datasheet_claim_guard/guard_compact.py` | 48 | 0 (Python stdlib) | Minimal embeddable validator & compiler with identical JSON-LD / `llms.txt` output |
+| Readable | `datasheet_claim_guard/guard.py` | 285 | 0 (Python stdlib) | Full typing, descriptive `ClaimValidationError` diagnostics, and 4-subcommand CLI |
+| Compact | `datasheet_claim_guard/guard_compact.py` | 61 | 0 (Python stdlib) | Minimal embeddable validator & compiler with identical JSON-LD / `llms.txt` output |
 
 ## Install
 
