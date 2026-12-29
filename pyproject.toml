@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datasheet-claim-guard"
+version = "0.1.0"
+description = "Zero-dependency provenance validator (T1/T2/T3/U) and Schema.org TechArticle/FAQPage JSON-LD + llms.txt compiler for hardware datasheets."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "tommyapi", email = "252654720+Tommyapi@users.noreply.github.com"}]
+keywords = ["datasheet", "hardware", "provenance", "json-ld", "llms-txt", "geo", "faqpage"]
+
+[project.scripts]
+datasheet-claim-guard = "datasheet_claim_guard.guard:main"

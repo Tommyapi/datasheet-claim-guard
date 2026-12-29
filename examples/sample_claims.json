@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "topics": [
+    {
+      "id": "Q01",
+      "en": "What are the UART logic voltage levels on DIST-100A vs DIST-100B?",
+      "zh": "DIST-100A 与 DIST-100B 的串口逻辑电平分别是多少？"
+    },
+    {
+      "id": "Q02",
+      "en": "What is the exact mating connector part number on DIST-100A?",
+      "zh": "DIST-100A 的配对连接器具体料号是什么？"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "topic": "Q01",
+      "model": "DIST-100A",
+      "parameter": "uart_logic_level",
+      "tier": "T1",
+      "en": "DIST-100A uses fixed 3.3 V TTL UART logic (115,200 bps, 8N1) independent of its 9-24 V DC supply rail.",
+      "zh": "DIST-100A 采用固定 3.3 V TTL 串口逻辑（115200 bps，8N1），独立于 9-24 V 外部供电。",
+      "conditions": "25 C ambient, rev 2.1 hardware",
+      "revision": "Datasheet Rev 2.1 Section 4.2",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "C002",
+      "topic": "Q01",
+      "model": "DIST-100B",
+      "parameter": "uart_logic_level",
+      "tier": "T2",
+      "en": "DIST-100B is factory-confirmed to tolerate both 3.3 V and 5 V UART logic levels; do not extrapolate 5 V tolerance to DIST-100A.",
+      "zh": "DIST-100B 经工厂确认兼容 3.3 V 与 5 V 串口逻辑电平，严禁外推至 DIST-100A。",
+      "conditions": "Rev B carrier board only",
+      "revision": "Factory Engineering Note #14",
+      "date": "2026-12-30",
+      "forbidden_assertions": [
+        "DIST-100A.*5\\s*V\\s*(tolerant|UART|TTL)"
+      ]
+    },
+    {
+      "id": "C003",
+      "topic": "Q02",
+      "model": "DIST-100A",
+      "parameter": "connector_part_number",
+      "tier": "U",
+      "en": "DIST-100A uses a 6-pin 0.8 mm pitch receptacle; exact vendor series part number is unverified in controlled files and must not be guessed.",
+      "zh": "DIST-100A 使用 6 芯 0.8 mm 间距插座；具体连接器厂牌系列号尚未在受控图纸核实，不得猜测。",
+      "conditions": "Ships with pre-crimped 6-wire pigtail harness",
+      "revision": "Unverified pending mechanical BOM freeze",
+      "date": "2026-12-30",
+      "forbidden_assertions": [
+        "SUR0\\.8",
+        "BM06B"
+      ]
+    }
+  ]
+}
